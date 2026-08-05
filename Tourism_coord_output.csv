@@ -1,0 +1,487 @@
+point_index,OBJECTID *,Shape *,osm_id,osm_type,name,tourism,x,y,cluster,is_centre,centre_index
+0,1,Point,1420435327,ways_poly,Taman Tempat Wisata Bedhung Lepen,buatan,433254.0713,9134265.615,1,False,74
+1,2,Point,340169800,ways_poly,Museum Pendidikan Indonesia. MPI UNY,buatan,432429.4275,9140547.839,1,False,74
+2,3,Point,530862903,ways_poly,Museum Engine R. Ahmad Imanullah,buatan,435806.27,9138899.14,1,False,74
+3,4,Point,739731309,ways_poly,Panggung Krapyak,budaya,429506.0312,9134703.072,1,False,74
+4,5,Point,122965970,ways_poly,Museum Kereta Karaton,buatan,429730.9168,9137155.294,1,False,74
+5,6,Point,530392853,ways_poly,Cagar Budaya Ambar Ketawang,budaya,425441.0524,9137361.174,1,False,74
+6,7,Point,110996272,ways_poly,Kebun Binatang Gembira Loka,buatan,433470.0289,9137117.1,1,False,74
+7,8,Point,535944235,ways_poly,Pendhapa Art Space,buatan,429146.5866,9134602.896,1,False,74
+8,9,Point,537403314,ways_poly,Taman Kuliner Utara,buatan,433258.0387,9142736.941,1,False,74
+9,10,Point,216214440,ways_poly,Royal Cemetery Kotagede,budaya,433613.1707,9134496.167,1,False,74
+10,11,Point,191907719,ways_poly,Affandi Museum,budaya,433438.6556,9139667.545,1,False,74
+11,12,Point,613354731,ways_poly,Gedung Boediarjo,<Null>,435697.4477,9138960.546,1,False,74
+12,13,Point,362198001,ways_poly,Pesanggrahan Ambarukmo,budaya,434086.9597,9139727.481,1,False,74
+13,14,Point,549662633,ways_poly,Taman Sari Water Castle,budaya,429341.6211,9136655.444,1,False,74
+14,15,Point,1124378830,ways_poly,Andi Bayou Museum,budaya,428174.6562,9140431.589,1,False,74
+15,16,Point,122797967,ways_poly,Bumi Perkemahan Babarsari,alam,435676.1631,9141074.997,1,False,74
+16,17,Point,613593758,ways_poly,Museum Tani Jawa Indonesia,budaya,430727.9588,9124007.854,8,False,286
+17,18,Point,509815814,ways_poly,Galeri Gambir,budaya,431302.5716,9145136.337,1,False,74
+18,19,Point,120381029,ways_poly,Monumen Jogja Kembali,budaya,430491.1659,9143330.617,1,False,74
+19,20,Point,534916996,ways_poly,Museum Sejarah Purbakala Pleret,budaya,434449.5902,9130189.697,8,False,286
+20,21,Point,1099497133,ways_poly,Jogja Exotarium Mini Zoo,buatan,429361.2691,9145680.316,1,False,74
+21,22,Point,340887673,ways_poly,Museum Memorial HM Soeharto,budaya,420666.2735,9138694.494,1,False,74
+22,23,Point,1011941918,ways_poly,Museum Seniman Giri Sapto,budaya,432984.4345,9124525.281,8,False,286
+23,24,Point,201276650,ways_poly,Museum Gumuk Pasir Parangtritis,buatan,423096.328,9114614.225,5,False,235
+24,25,Point,721051168,ways_poly,Tugu Ceret,<Null>,422397.186,9114578.135,5,False,235
+25,26,Point,1178309132,ways_poly,Desa Wisata Pulesari,alam,430738.3657,9157121.474,9,False,303
+26,27,Point,363134991,ways_poly,Museum Geoteknologi Mineral,buatan,435455.071,9139791.548,1,False,74
+27,28,Point,566290698,ways_poly,Tugu Bunga,<Null>,431461.0485,9139076.707,1,False,74
+28,29,Point,622832564,ways_poly,Bumi Perkemahan Kedungsriti,alam,437600.57,9159252.259,9,False,303
+29,30,Point,365440822,ways_poly,Museum Historia 24249,buatan,441411.3991,9145773.02,10,False,427
+30,31,Point,620546188,ways_poly,Tebing Breksi,alam,445403.0978,9139817.012,10,False,427
+31,32,Point,1124348063,ways_poly,Museum Serangga UGM,buatan,431902.4126,9141192.96,1,False,74
+32,33,Point,1018225857,ways_poly,Museum Plataran,budaya,440826.7558,9147208.828,10,False,427
+33,34,Point,1350892849,ways_poly,Bukit Klangon,alam,439856.4518,9162436.78,9,False,303
+34,35,Point,301593193,ways_poly,Desa Wisata Kelor,buatan,429662.5644,9155328.652,9,False,303
+35,36,Point,1124378046,ways_poly,Romo Mangun Museum,buatan,430641.2721,9139501.191,1,False,74
+36,37,Point,1124380002,ways_poly,Museum Monumen Pangeran Diponegoro Sasana Wiratama,budaya,428496.4228,9139247.779,1,False,74
+37,38,Point,1388767663,ways_poly,Museum Sasmitaloka Panglima Besar Jenderal Sudirman,budaya,431157.2628,9137494.562,1,False,74
+38,39,Point,1124795346,ways_poly,Museum Sejarah Jawa,budaya,429697.3083,9132907.742,1,False,74
+39,40,Point,529349093,ways_poly,Plengkung Tarunasura,budaya,430168.9526,9137345.629,1,False,74
+40,41,Point,338498055,ways_poly,Museum Sri Sultan Hamengkubuwono IX,budaya,429926.3011,9136839.149,1,False,74
+41,42,Point,1266063992,ways_poly,Pojok Beteng Wetan,budaya,430363.3297,9136155.03,1,False,74
+42,43,Point,1124727278,ways_poly,Museum Sidik Martowidjojo,budaya,429762.2503,9136821.678,1,False,74
+43,44,Point,629374560,ways_poly,Tirtodipuran Link,buatan,430198.3547,9135674.121,1,False,74
+44,45,Point,613706990,ways_poly,Museum Padepokan Sumber Karahayon,budaya,434883.7086,9131177.934,1,False,74
+45,46,Point,188171415,ways_poly,Purawisata,<Null>,430517.5427,9136813.739,1,False,74
+46,47,Point,614683140,ways_poly,Doellapangan Jodog Art Gallery,buatan,424244.6557,9125714.971,5,False,235
+47,48,Point,535893917,ways_poly,Museum Wayang Beber Sekartaji,budaya,423753.3616,9123965.747,5,False,235
+48,49,Point,1086851759,ways_poly,Monument Air Force Base,<Null>,436903.6787,9139578.086,1,False,74
+49,50,Point,1124789070,ways_poly,Museum Rumah Garuda,budaya,427451.895,9125700.171,8,False,286
+50,51,Point,610354312,ways_poly,Galeri Amri Yahya,budaya,428758.2539,9137844.741,1,False,74
+51,52,Point,1266553557,ways_poly,Benteng Vredeburg,budaya,430135.0197,9137726.224,1,False,74
+52,53,Point,1111990755,ways_poly,Museum Bahari Yogyakarta,budaya,428290.737,9137616.011,1,False,74
+53,54,Point,612884365,ways_poly,Museum Bantul Masa Belanda,budaya,425004.5467,9124602.841,5,False,235
+54,55,Point,1340667742,ways_poly,Wisata Watu Gendong,alam,463644.2409,9133355.029,10,False,427
+55,56,Point,886374283,ways_poly,Bumi Perkemahan Sermo,alam,404165.1583,9134902.345,6,False,243
+56,57,Point,1124774604,ways_poly,Museum Kayu Wanagama,buatan,450065.2935,9127450.898,8,False,286
+57,58,Point,1124774229,ways_poly,Museum Radio AURI PC 2,budaya,449656.6703,9121109.573,8,False,286
+58,59,Point,1096161600,ways_poly,Lembah Desa Pulutan,alam,451662.6201,9120277.441,8,False,286
+59,60,Point,613425863,ways_poly,Ndalem Kaneman,budaya,429119.0739,9136852.33,1,False,74
+60,61,Point,610410080,ways_poly,Museum Satwa Gembira Loka Zoo,buatan,433630.7892,9137174.748,1,False,74
+61,62,Point,361661917,ways_poly,Museum Ullen Sentalu,budaya,436396.9522,9160140.05,9,False,303
+62,63,Point,316773368,ways_poly,Museum Sonobudoyo Unit I,budaya,429871.4542,9137517.257,1,False,74
+63,64,Point,1464432284,ways_poly,Bank Indonesia Heritage,<Null>,430067.2272,9137583.057,1,False,74
+64,65,Point,613199447,ways_poly,UPY Museorium of History,budaya,427345.5042,9137134.169,1,False,74
+65,66,Point,1223399495,ways_poly,Kawasan Wisata Bendhung Lepen,buatan,433240.8388,9134277.466,1,False,74
+66,67,Point,1420446744,ways_poly,Kawasan Wisata Dermaga Cinta,buatan,433162.7351,9134383.93,1,False,74
+67,68,Point,534582618,ways_poly,Museum Kerajinan Kulit Manding,budaya,428353.3909,9127263.853,8,False,286
+68,69,Point,928792511,ways_poly,Pojok Beteng Kulon,budaya,429011.7773,9136342.456,1,False,74
+69,70,Point,561984573,ways_poly,Sindu Kusuma Edupark,buatan,428938.1716,9141488.401,1,False,74
+70,71,Point,542298637,ways_poly,Kraton Ngayogyakarta Hadiningrat ꦏꦝꦠꦺꦴꦤ꧀ꦔꦪꦺꦴꦒꦾꦏꦂꦠꦲꦢꦶꦤꦶꦁꦫꦠ꧀,budaya,429841.869,9136901.366,1,False,74
+71,72,Point,123631553,ways_poly,Museum Biologi Sultan Agung,buatan,431025.6508,9137555.718,1,False,74
+72,73,Point,301868884,ways_poly,Pantai Glagah,alam,398171.7201,9124817.013,6,False,243
+73,74,Point,610114066,ways_poly,Jogja Gallery,buatan,430067.3259,9137451.351,1,True,74
+74,75,Point,1152817623,ways_poly,Pojok Beteng Lor Wetan,budaya,430441.8314,9137318.549,1,False,74
+75,76,Point,1124727877,ways_poly,Museum Sonobudoyo Unit II,budaya,430121.9116,9137296.994,1,False,74
+76,77,Point,1421137084,ways_poly,Gamplong Studio,buatan,415810.5169,9137062.521,6,False,243
+77,78,Point,613354736,ways_poly,Museum Pusat TNI-AU Dirgantara Mandala,buatan,435624.3508,9138899.339,1,False,74
+78,79,Point,310361685,ways_poly,Pantai Baron,alam,450303.1486,9101440.543,11,False,447
+79,80,Point,310371252,ways_poly,Pantai Drini,alam,453462.0121,9100404.457,11,False,447
+80,81,Point,620576281,ways_poly,Gallery Ruang Pameran SMSR,buatan,428250.6738,9136044.155,1,False,74
+81,82,Point,1124793069,ways_poly,Museum Muhammadiyah,budaya,432070.54,9133983.954,1,False,74
+82,83,Point,273193684,ways_poly,Pojok Beteng Lor,budaya,429041.1271,9137264.794,1,False,74
+83,84,Point,1032826892,ways_poly,Tegaldowo,buatan,425219.4602,9130494.239,1,False,74
+84,85,Point,613241284,ways_poly,Museum dan Tanah Liat,buatan,427191.2973,9135543.767,1,False,74
+85,86,Point,359047460,ways_poly,Museum Wayang,budaya,435287.3474,9136146.278,1,False,74
+86,87,Point,1095304135,ways_poly,Resto HeHa sky view,buatan,442475.7342,9132312.246,8,False,286
+87,88,Point,1376985274,ways_poly,Cagar Budaya Bulurejo,budaya,407888.2118,9132995.449,6,False,243
+88,89,Point,9985968,relations,Museum Sandi,budaya,430657.609,9139457.783,1,False,74
+89,90,Point,122741626,ways_poly,Borobudur,budaya,412177.3039,9158962.559,2,False,124
+90,91,Point,201295597,ways_poly,Galeri Unik dan Seni Borobudur,buatan,411918.7119,9159306.343,2,False,124
+91,92,Point,1178309132,ways_poly,Desa Wisata Pulesari,alam,430738.3657,9157121.474,9,False,303
+92,93,Point,191260616,ways_poly,Museum Kapal Samudraraksa,buatan,412124.8641,9159320.123,2,False,124
+93,94,Point,570627810,ways_poly,Candi Pawon,budaya,413913.0515,9159167.286,2,False,124
+94,95,Point,1339058491,ways_poly,Gereja Ayam,budaya,409656.3467,9159208.887,2,False,124
+95,96,Point,1190185642,ways_poly,Museum Borobudur,budaya,412265.1014,9159385.128,2,False,124
+96,97,Point,1166034335,ways_poly,Kandang Gajah,buatan,411894.6544,9159103.734,2,False,124
+97,98,Point,1322466733,ways_poly,Museum dan Kampung Seni Borobudur,budaya,411468.4699,9159481.325,2,False,124
+98,99,Point,474496339,ways_poly,Candi Mendut,budaya,415067.4673,9159315.435,2,False,124
+99,100,Point,542316518,ways_poly,Museum Prambanan,budaya,444141.9683,9143372.718,10,False,427
+100,101,Point,256997594,ways_poly,Candi Sewu,budaya,444081.3417,9143978.945,10,False,427
+101,102,Point,1350892849,ways_poly,Bukit Klangon,alam,439856.4518,9162436.78,9,False,303
+102,103,Point,609459857,ways_poly,Candi Plaosan Lor,budaya,445367.3891,9144352.302,10,False,427
+103,104,Point,1382315949,ways_poly,Temple Zoo,buatan,444282.7121,9143152.506,10,False,427
+104,105,Point,12872405256,nodes,Joglo Jeep,<Null>,420400.3838,9160548.045,2,False,124
+105,106,Point,10609419823,nodes,PUNCAK WIDOSARI,alam,406082.7796,9153435.972,2,False,124
+106,107,Point,3687817125,nodes,EMBUNG TONOGORO,buatan,415676.0198,9153345.642,2,False,124
+107,108,Point,1711057152,nodes,Borobudur Nirwana Sunrise,alam,409279.3321,9159054.442,2,False,124
+108,109,Point,12989136501,nodes,Preparation area Temple access,<Null>,412632.1904,9159066.102,2,False,124
+109,110,Point,5147370321,nodes,Mongkrong Hill View,alam,408947.7775,9156015.746,2,False,124
+110,111,Point,9409502531,nodes,Bukit Rhema (Chicken Church),alam,409614.0919,9159216.374,2,False,124
+111,112,Point,4766762822,nodes,Bukit Barede,alam,410059.2888,9159120.806,2,False,124
+112,113,Point,5317661098,nodes,Punthuk Setumbu Reforestation Project,alam,409287.929,9159041.036,2,False,124
+113,114,Point,2965701493,nodes,Candi Gunung Wukir,budaya,422440.5946,9156073.713,2,False,124
+114,115,Point,4933768622,nodes,Bukit Dagi,alam,411784.1181,9159518.924,2,False,124
+115,116,Point,8901400200,nodes,Gunung Kunir,alam,403603.186,9156284.153,2,False,124
+116,117,Point,8493661769,nodes,Grojogan Watu Purbo,alam,427178.3329,9156561.948,9,False,303
+117,118,Point,2024619177,nodes,Bukit Punthuk Setumbu,alam,409310.8647,9159017.011,2,False,124
+118,119,Point,530763485,ways_poly,Tubing Jogja,<Null>,435515.24,9141331.187,1,False,74
+119,120,Point,951717293,ways_poly,Resto HeHa sky view,<Null>,442518.8443,9132417.075,8,False,286
+120,121,Point,1376985267,ways_poly,Cagar Budaya Bulurejo,<Null>,407892.8968,9132950.265,6,False,243
+121,122,Point,372482039,ways_poly,Museum Fort Vredeburg (Diorama 4),<Null>,430202.695,9137785.651,1,False,74
+122,123,Point,277747083,ways_poly,Government Tourist Information Center,<Null>,430067.8694,9138280.309,1,False,74
+123,124,Point,1166034242,ways_poly,Pusat Informasi,<Null>,412630.9496,9159053.876,2,True,124
+124,125,Point,1456208328,ways_poly,Delanggu Eco Park,<Null>,467765.1806,9157739.554,3,False,128
+125,126,Point,1124568214,ways_poly,Musyafiq Art Gallery,<Null>,459443.9223,9151136.913,3,False,128
+126,127,Point,496111356,ways_poly,Blumbang Pusur,<Null>,461047.8633,9159050.492,3,False,128
+127,128,Point,495889638,ways_poly,Pemancingan Desa Pusur,<Null>,460958.869,9159067.961,3,True,128
+128,129,Point,353800190,ways_poly,Artwork Gerabah Putaran Miring Melikan,<Null>,458655.7286,9140042.213,10,False,427
+129,130,Point,20197232,relations,Taman Nyi Ageng Rakit Krakitan,<Null>,459726.9122,9142615.933,10,False,427
+130,131,Point,19801411,relations,Taman Air Pancingan 1000 janti,<Null>,460763.7539,9160642.708,3,False,128
+131,133,Point,11067420896,nodes,Camp Kandang Kidang,<Null>,396837.849,9183673.584,4,False,133
+132,134,Point,10945898110,nodes,Nepal Van Java,<Null>,398166.4303,9179662.543,4,True,133
+133,135,Point,10961571970,nodes,Taman Rekreasi Kyai Langgeng Kab. Magelang,<Null>,412711.2825,9172731.957,2,False,124
+134,136,Point,4450700996,nodes,Natural stone,<Null>,426271.2336,9156067.146,9,False,303
+135,137,Point,5713275121,nodes,Sunset viewpoint,<Null>,413471.5862,9158357.759,2,False,124
+136,138,Point,5029786822,nodes,Village Klipoh (Nglipoh),<Null>,410056.7085,9158043.508,2,False,124
+137,139,Point,10841260573,nodes,Peta Borobudur,<Null>,412773.6621,9159116.798,2,False,124
+138,140,Point,10841260574,nodes,Informasi Cuaca dari BMKG,<Null>,412690.9563,9159101.047,2,False,124
+139,141,Point,10849500306,nodes,Peta Lokasi Situs di Kawasan Strategis Nasional Borobudur,<Null>,412089.2075,9158964.905,2,False,124
+140,142,Point,1711057140,nodes,Borobudur Nirwana Sunrise / Punthuk Setumbu,<Null>,409691.9113,9158642.821,2,False,124
+141,143,Point,11862281131,nodes,Camping Ground Gunung Andong,<Null>,431278.1925,9183151.046,7,False,259
+142,144,Point,5576170025,nodes,ketep pass,<Null>,431761.3951,9171447.046,7,False,259
+143,145,Point,3621475729,nodes,Viewpoint Merapi,<Null>,438934.8281,9174325.638,7,False,259
+144,146,Point,6246377788,nodes,Gunung Merapi,<Null>,439023.4329,9166531.394,9,False,303
+145,147,Point,4376800275,nodes,Pos II,<Null>,439533.9419,9167441.821,9,False,303
+146,148,Point,8836326201,nodes,Borobudur Highlands,<Null>,405258.3344,9154799.068,2,False,124
+147,149,Point,11903990896,nodes,Gedong Pass,<Null>,438624.8501,9180226.306,7,False,259
+148,150,Point,6512747628,nodes,Campground Pos Pemancar,<Null>,437869.2687,9177298.481,7,False,259
+149,151,Point,6512719993,nodes,Jembatan Setan,<Null>,438303.7209,9176689.957,7,False,259
+150,152,Point,13096859971,nodes,火山熔岩Gubug Merapi Arum Sari,buatan,433617.6988,9160194.064,9,False,303
+151,153,Point,9793877613,nodes,Pemandian Air Panas Tirta Madu Barokah,buatan,410371.6695,9163193.981,2,False,124
+152,154,Point,9793877615,nodes,Pemandian Air Panas Ngasinan,budaya,410377.7563,9163296.018,2,False,124
+153,155,Point,12638401718,nodes,Kali Talang,alam,440574.6537,9161826.72,9,False,303
+154,156,Point,10020006010,nodes,Candi Prambanan,budaya,443924.7629,9143083.467,10,False,427
+155,157,Point,6512327885,nodes,Titik pandang,alam,439825.8717,9162421.585,9,False,303
+156,158,Point,2965717627,nodes,Candi Sojiwan,budaya,444440.9603,9142103.153,10,False,427
+157,159,Point,10075081985,nodes,Teras Kaca,buatan,440749.7802,9103940.862,11,False,447
+158,160,Point,4228245911,nodes,Laut Bekah,alam,437729.0455,9104910.785,5,False,235
+159,161,Point,6693682201,nodes,Pantai Kesirat,alam,437763.747,9105001.38,5,False,235
+160,162,Point,8244428814,nodes,Gunung Suru Sukorini,alam,398066.0519,9130910.198,6,False,243
+161,163,Point,8219690283,nodes,Bukit Wisata Pulepayung,alam,403357.9097,9137722.15,6,False,243
+162,164,Point,10037468490,nodes,Nyi Ageng Serang,buatan,407027.8046,9130484.671,6,False,243
+163,165,Point,8890288200,nodes,Puncak Goa Jepang,alam,426009.2434,9115537.311,5,False,235
+164,166,Point,4691760992,nodes,Batik Museum,buatan,431349.4242,9138270.177,1,False,74
+165,167,Point,7097841489,nodes,Galeri Lorong,buatan,427603.5043,9135579.608,1,False,74
+166,168,Point,8242289488,nodes,Bukit Jangkang,alam,403463.9482,9135218.293,6,False,243
+167,169,Point,4013846299,nodes,Bukit Bego,alam,434198.684,9123859.711,8,False,286
+168,170,Point,3395437720,nodes,Makam Raja-Raja Mataram Imogiri,budaya,433557.8098,9124386.398,8,False,286
+169,171,Point,4832034854,nodes,Candi Sari,budaya,442025.2215,9142031.899,10,False,427
+170,172,Point,2075197723,nodes,Candi Sambisari,budaya,439018.5402,9141932.965,10,False,427
+171,173,Point,10774607747,nodes,Jogja National Museum,buatan,428691.7347,9137750.941,1,False,74
+172,174,Point,8493661769,nodes,Grojogan Watu Purbo,alam,427178.3329,9156561.948,9,False,303
+173,175,Point,11496031049,nodes,Leksa Ganesha Batik,budaya,428734.5421,9129820.931,1,False,74
+174,176,Point,9811828873,nodes,Kids Fun,buatan,438383.6992,9134615.221,1,False,74
+175,177,Point,3630844910,nodes,Sentra Wayang Kulit - Gendheng,budaya,424260.7722,9133296.545,1,False,74
+176,178,Point,3359764340,nodes,Kalibiru,alam,404014.8722,9136801.643,6,False,243
+177,179,Point,11341202005,nodes,Museum Istana Yogyakarta,budaya,429901.7082,9137655.434,1,False,74
+178,180,Point,12003231019,nodes,Museum Kampung Hilang,budaya,440245.9224,9155676.087,9,False,303
+179,181,Point,11908280169,nodes,"Wisata Wonoasri, Pucang Kembar",alam,436479.2822,9161185.529,9,False,303
+180,182,Point,5085151623,nodes,The Lost World Castle,buatan,439470.814,9159464.324,9,False,303
+181,183,Point,4027234735,nodes,Viewpoint Lava Solidified Merapi,<Null>,438774.9464,9161790.845,9,False,303
+182,184,Point,4027234733,nodes,Petilasan Mbah Marijan Kinahrejo,buatan,438680.1373,9161760.818,9,False,303
+183,185,Point,4017400175,nodes,TPR Plawangan And Goa Japan Ground,<Null>,436723.6148,9160992.614,9,False,303
+184,186,Point,4859203321,nodes,Bunker Kaliadem,alam,439077.9186,9161811.241,9,False,303
+185,187,Point,4278281578,nodes,Candi Hati Kudus Yesus,budaya,425033.4262,9123808.124,5,False,235
+186,188,Point,8906533211,nodes,Lepo Waterfall,alam,441817.1285,9121156.395,8,False,286
+187,189,Point,4957149138,nodes,Air Terjun Sri Gethuk,alam,443743.4559,9121945.358,8,False,286
+188,190,Point,8070504232,nodes,Seribu Batu Rumah Hobbit,alam,437300.0617,9123332.484,8,False,286
+189,191,Point,8395855553,nodes,Hutan Pinus Sari,alam,437274.8216,9123822.47,8,False,286
+190,192,Point,8462958293,nodes,Bukit Lintang Sewu,alam,437787.2727,9125075.829,8,False,286
+191,193,Point,8070504267,nodes,Hutan Pinus Asri,alam,437770.8574,9124387.36,8,False,286
+192,194,Point,4953861122,nodes,Hutan Pinus Becici,alam,437970.6254,9126576.196,8,False,286
+193,195,Point,6403333085,nodes,Watu Giring,buatan,459049.0981,9116074.32,11,False,447
+194,196,Point,5085151624,nodes,Hobbit House Merapi,buatan,439508.2915,9159450.994,9,False,303
+195,197,Point,10032747323,nodes,Nara Kupu Village,buatan,435469.822,9154910.108,9,False,303
+196,198,Point,13096859971,nodes,Gubug Merapi Arum Sari,buatan,433617.6988,9160194.064,9,False,303
+197,199,Point,9989782453,nodes,Kali Opak 7 Bulan,alam,442991.3373,9146103.103,10,False,427
+198,200,Point,3521358939,nodes,Watulumbung,buatan,424901.4654,9116411.375,5,False,235
+199,201,Point,9914393337,nodes,Galeri Kahangnan,buatan,423276.5766,9131738.819,1,False,74
+200,202,Point,3669681902,nodes,Puncak Clongop,alam,455472.6596,9135489.644,10,False,427
+201,203,Point,9491384155,nodes,Puncak Kleco,alam,412543.0436,9147420.831,2,False,124
+202,204,Point,3623170401,nodes,Gunung Lanang,alam,405219.0278,9143580.005,6,False,243
+203,205,Point,6320428440,nodes,Selfie Park Taman Pule,buatan,432360.8321,9135924.136,1,False,74
+204,206,Point,3687817125,nodes,EMBUNG TONOGORO,buatan,415676.0198,9153345.642,2,False,124
+205,207,Point,10302177858,nodes,Obelix Village,buatan,430895.3979,9150168.286,9,False,303
+206,208,Point,11549942982,nodes,Pintu Masuk Ledok Sambi,buatan,436874.4187,9154764.746,9,False,303
+207,209,Point,4769328924,nodes,TLCN Jeep Tour Merapi,buatan,438054.4874,9159636.522,9,False,303
+208,210,Point,10030873544,nodes,Sawah Kerjo,alam,467858.1764,9119185.661,11,False,447
+209,211,Point,8806522027,nodes,Asram edupark,buatan,428658.2859,9146338.324,1,False,74
+210,212,Point,10774907815,nodes,Museum Dewantara Kirti Griya,budaya,431468.2011,9137158.679,1,False,74
+211,213,Point,3481033672,nodes,Blue Lagoon,alam,439389.5173,9148344.205,10,False,427
+212,214,Point,10302018234,nodes,Suraloka Interactive Zoo,buatan,436145.6313,9159054.721,9,False,303
+213,215,Point,591450980,nodes,Museum Perjuangan Yogyakarta,budaya,430744.4022,9135939.885,1,False,74
+214,216,Point,3229569961,nodes,Cemeti - Institute for Art and Society,buatan,429703.5559,9135807.432,1,False,74
+215,217,Point,10561649222,nodes,Diorama Arsip Jogja,buatan,434607.3705,9137725.312,1,False,74
+216,218,Point,11057432905,nodes,LAV Gallery,buatan,429623.9269,9135637.625,1,False,74
+217,219,Point,6954551494,nodes,Bukit Paralayang Watuguprit,alam,427948.6705,9112673.642,5,False,235
+218,220,Point,5477193843,nodes,Goa Jepang,alam,426062.2862,9115516.778,5,False,235
+219,221,Point,9465017196,nodes,Puncak Kayangan,alam,426010.7347,9115386.533,5,False,235
+220,222,Point,4771123823,nodes,Museum Pangeran Diponegoro,budaya,428499.8759,9139171.069,1,False,74
+221,223,Point,6781069394,nodes,Situs Warungboto,budaya,433101.8193,9136619.539,1,False,74
+222,224,Point,3395885776,nodes,Kebun Buah Mangunan,alam,436603.4243,9122126.864,8,False,286
+223,225,Point,4782419531,nodes,Bukit Mojo (wooden lookouts),alam,437548.2762,9120515.817,8,False,286
+224,226,Point,10965465707,nodes,Bukit Panguk Kediwung - sunrise,alam,438343.7827,9120109.442,8,False,286
+225,227,Point,4269720793,nodes,Goa Lawa,alam,450882.973,9112909.884,11,False,447
+226,228,Point,4756181021,nodes,Ruang Mes 56,buatan,430197.8472,9135382.996,1,False,74
+227,229,Point,4847242123,nodes,Batik Kelik,budaya,430512.9584,9134995.325,1,False,74
+228,230,Point,4969488321,nodes,Kaula Leather,buatan,428052.5761,9135654.026,1,False,74
+229,231,Point,4969488322,nodes,Kalpiko Batik course,buatan,429359.003,9136871.313,1,False,74
+230,232,Point,4977885324,nodes,Pinnus Pengger,alam,440373.57,9129900.51,8,False,286
+231,233,Point,7106574985,nodes,bale banjar sangkring art space,buatan,427569.8109,9136399.618,1,False,74
+232,234,Point,4782422421,nodes,Bukit Tambaling (wood lookouts),alam,436901.0515,9121393.367,8,False,286
+233,235,Point,5045546524,nodes,Wista watu goyang,alam,435197.5419,9123719.91,8,False,286
+234,236,Point,6021058586,nodes,Sandboarding Tirto Segoro,alam,425176.7575,9114026.246,5,True,235
+235,237,Point,10281729744,nodes,Mandala Majapahit UGM,buatan,431463.1883,9140853.021,1,False,74
+236,238,Point,4934869580,nodes,Puncak Bucu,alam,438600.0649,9130959.3,8,False,286
+237,239,Point,13448610447,nodes,Gunungan,budaya,396657.8767,9127683.711,6,False,243
+238,240,Point,13448610576,nodes,Hamemayu Hayuningrat,buatan,396768.8783,9127994.318,6,False,243
+239,241,Point,9605207535,nodes,Gunung Seplawan,alam,402119.9219,9140739.69,6,False,243
+240,242,Point,3623170461,nodes,Puncak Gunung Gajah,alam,401505.6285,9140214.682,6,False,243
+241,243,Point,2076069019,nodes,Candi Gebang,budaya,435628.9136,9143137.795,1,False,74
+242,244,Point,8241934034,nodes,Wisata Alam Kalibiru,alam,403876.84,9137060.187,6,True,243
+243,245,Point,10281931441,nodes,Museum RS Mata Dr Yap Prawirohusodo,budaya,431084.2043,9139896.489,1,False,74
+244,246,Point,3661147704,nodes,Tugu Udang Wisata Kaliurang,budaya,436797.2676,9159517.708,9,False,303
+245,247,Point,11898480537,nodes,HM9,<Null>,437110.9357,9179452.995,7,False,259
+246,248,Point,10837163744,nodes,Pos Bayangan 1,<Null>,436246.6391,9179666.971,7,False,259
+247,249,Point,9894222370,nodes,Sunrise Camp Puncak Ngratan,<Null>,434233.5299,9185813.025,7,False,259
+248,250,Point,10837164052,nodes,Pinttu Rimba,<Null>,434288.0325,9174190.519,7,False,259
+249,251,Point,6212285697,nodes,Balong Camping Ground,<Null>,434159.167,9187333.103,7,False,259
+250,252,Point,4299067691,nodes,Rest Area,<Null>,432894.1299,9171442.769,9,False,303
+251,253,Point,10961531578,nodes,Museum BPK RI,<Null>,413278.4726,9173763.973,2,False,124
+252,254,Point,9161937317,nodes,Mangli Sky View,<Null>,400735.619,9181014.158,4,False,133
+253,255,Point,10706707605,nodes,NEPAL VAN JAVA Dusun Butuh,<Null>,398072.3204,9179669.18,4,False,133
+254,256,Point,5964985580,nodes,Gerbang Jalur Sejati Gunung Sumbing,<Null>,398111.1783,9180083.452,4,False,133
+255,257,Point,10706702005,nodes,SILANCUR HIGHLAND,<Null>,401559.449,9180314.071,4,False,133
+256,258,Point,4285336989,nodes,Pasar Bubrah,<Null>,439258.3917,9167029.483,9,False,303
+257,259,Point,5589736292,nodes,Taman Wisata Kopeng,<Null>,435909.4412,9182155.703,7,False,259
+258,260,Point,10725165805,nodes,Puncak Alap-Alap,<Null>,430920.3867,9183423.273,7,True,259
+259,261,Point,9894226181,nodes,Camp Area,<Null>,430508.9238,9183113.139,7,False,259
+260,262,Point,9794609893,nodes,Taman Air Kalibening,<Null>,414019.596,9179375.031,4,False,133
+261,263,Point,652724127,nodes,Batu Tulis,<Null>,437956.139,9176896.507,7,False,259
+262,264,Point,2965885685,nodes,Candi Umbul,<Null>,422423.9096,9186439.88,7,False,259
+263,265,Point,6535314787,nodes,Klangon Hill,<Null>,439916.1166,9162398.039,9,False,303
+264,266,Point,9797929920,nodes,Museum Gula,<Null>,451647.7937,9146499.012,10,False,427
+265,267,Point,5467416621,nodes,Sunset Temple Viewpoint,<Null>,444102.7563,9143289.289,10,False,427
+266,268,Point,13636214753,nodes,Reca Carat,<Null>,468139.8912,9152861.124,3,False,128
+267,269,Point,8092709917,nodes,R. Mas bagio di umbul ponggok,<Null>,459840.6764,9158492.765,3,False,128
+268,270,Point,11795216273,nodes,Prambanan entrance,<Null>,444348.1507,9142843.405,10,False,427
+269,271,Point,8836326201,nodes,Borobudur Highlands,<Null>,405258.3344,9154799.068,2,False,124
+270,272,Point,13356950128,nodes,Patung Polisi,<Null>,431074.3536,9139652.983,1,False,74
+271,273,Point,10219122732,nodes,Sobowono,<Null>,437267.7465,9155812.512,9,False,303
+272,274,Point,5076521521,nodes,Bakpia,<Null>,429484.7976,9137189.689,1,False,74
+273,275,Point,10159347904,nodes,Wana Jonggol,<Null>,437219.7002,9153201.456,9,False,303
+274,276,Point,492087623,nodes,Ketep,<Null>,439075.2148,9161872.806,9,False,303
+275,277,Point,13357124602,nodes,Gerpang Merapi,<Null>,439236.9521,9161372.21,9,False,303
+276,278,Point,13357130501,nodes,MerapiLand,<Null>,439118.9127,9161376.173,9,False,303
+277,279,Point,8519277412,nodes,Jalan Malioboro,<Null>,430111.5085,9138860.47,1,False,74
+278,280,Point,6389217874,nodes,Puncak Watu Wayang,<Null>,450498.9561,9133302.961,10,False,427
+279,281,Point,5511749322,nodes,Puncak Gunung Bagong,<Null>,449635.9936,9133229.146,10,False,427
+280,282,Point,8827014222,nodes,Gunung Nglanggeran,<Null>,449556.1281,9133242.934,10,False,427
+281,283,Point,6833706245,nodes,Candi Kimpulan,<Null>,435532.305,9150040.937,9,False,303
+282,284,Point,3661199899,nodes,Tlogo Putri Kaliurang,<Null>,437274.418,9160543.469,9,False,303
+283,285,Point,13366226201,nodes,BUKIT 94 (Bukit Songo Papat),<Null>,436071.9212,9159971.412,9,False,303
+284,286,Point,10173231153,nodes,Museum Sidik Martowidjojo,<Null>,429760.6467,9136820.59,1,False,74
+285,287,Point,10557787722,nodes,Glamping Seribu Batu,<Null>,437306.4952,9123415.476,8,True,286
+286,288,Point,6596244485,nodes,Batik and puppet workshop,<Null>,429674.8164,9136781.057,1,False,74
+287,289,Point,6596244486,nodes,Puppet workshop,<Null>,429672.1994,9136790.959,1,False,74
+288,290,Point,5669763821,nodes,"Pulo Kenanga (highest building in Tamansari, ruins)",<Null>,429499.0635,9136885.202,1,False,74
+289,291,Point,7847460485,nodes,jogjahydrographic,<Null>,429985.2219,9141516.926,1,False,74
+290,292,Point,5080600721,nodes,Ndalem Joyokusuman,<Null>,429755.4689,9137048.715,1,False,74
+291,293,Point,3585340843,nodes,Pesanggrahan Ambarbinangun,<Null>,426794.7472,9136284.054,1,False,74
+292,294,Point,5029837212,nodes,Bumi Perkemahan dan Wana Desa Sri Opak,<Null>,428295.153,9119422.851,5,False,235
+293,295,Point,5452040948,nodes,Luweng Sampang Watery Curtains,<Null>,451708.5735,9136787.961,10,False,427
+294,296,Point,4957712121,nodes,Tugu Garuda,<Null>,432254.171,9132522.881,1,False,74
+295,297,Point,5789545053,nodes,Ardhi M. Imam,<Null>,435474.8561,9137210.125,1,False,74
+296,298,Point,7196730585,nodes,Plennger Pain Forest,<Null>,440356.5849,9130060.473,8,False,286
+297,299,Point,8070564585,nodes,Becici,<Null>,437656.7389,9126668.483,8,False,286
+298,300,Point,4534412190,nodes,toko boeaya,<Null>,435620.6471,9139828.133,1,False,74
+299,301,Point,7847460585,nodes,jogjahydrographic,<Null>,429983.6358,9141515.74,1,False,74
+300,302,Point,9867149917,nodes,Freedom Batik Art Exposition,<Null>,429988.7,9138397.592,1,False,74
+301,303,Point,5716819421,nodes,Nawang Jagad,alam,436241.5913,9160184.48,9,False,303
+302,304,Point,3661255532,nodes,Elang jawa,buatan,437216.2232,9160539.435,9,True,303
+303,305,Point,4017399580,nodes,Panorama View,alam,436760.9172,9161063.275,9,False,303
+304,306,Point,8915359629,nodes,Taman Gardu Pandang,<Null>,436508.4912,9160663.195,9,False,303
+305,307,Point,6512331985,nodes,Museum Mini Merapi Sisa Hartaku,buatan,439233.4051,9159831.539,9,False,303
+306,308,Point,9895186814,nodes,Jembatan & Talang Plunyon Kalikuning,alam,437771.1236,9159714.813,9,False,303
+307,309,Point,4017399571,nodes,Bukit Pronojiwo,alam,437851.756,9160981.932,9,False,303
+308,310,Point,4923981289,nodes,Bunker Kaliadem,budaya,439098.2669,9161771.457,9,False,303
+309,311,Point,2000854488,nodes,Langgeng Art Foundation,buatan,429390.151,9135775.47,1,False,74
+310,312,Point,2712142975,nodes,Museum UGM,buatan,431415.9219,9140654.635,1,False,74
+311,313,Point,4194971492,nodes,bird market,buatan,428875.9087,9135029.914,1,False,74
+312,314,Point,10285928287,nodes,RuangDalam Art House,buatan,427442.8833,9135390.723,1,False,74
+313,315,Point,11057430508,nodes,SURVIVE ! Garage,buatan,427586.7763,9136061.979,1,False,74
+314,316,Point,6403565670,nodes,Kalisuci Cave Tubing,alam,460218.7347,9114600.705,11,False,447
+315,317,Point,10609419823,nodes,PUNCAK WIDOSARI,alam,406082.7796,9153435.972,2,False,124
+316,318,Point,6276248684,nodes,Redbase,buatan,429767.1157,9131714.367,1,False,74
+317,319,Point,4359484697,nodes,Candi Morangan,budaya,441490.6561,9150504.7,10,False,427
+318,320,Point,6512333485,nodes,Stonehenge Merapi,buatan,439045.2002,9159629.361,9,False,303
+319,321,Point,8070504243,nodes,Songgo Langit,alam,437884.385,9123594.393,8,False,286
+320,322,Point,9750683378,nodes,"Museum Pusat TNI AD ""Dharma Wiratama""",buatan,431138.1664,9139702.906,1,False,74
+321,323,Point,4303817847,nodes,Batu Papal Viewpoint,alam,446920.1323,9138936.352,10,False,427
+322,324,Point,11781137589,nodes,Watu Tapak Camp Hill,<Null>,445337.5748,9139998.566,10,False,427
+323,325,Point,4450700996,nodes,Natural stone,<Null>,426271.2336,9156067.146,9,False,303
+324,326,Point,8373804747,nodes,Candi Ijo,<Null>,446173.8889,9139558.676,10,False,427
+325,327,Point,5598659922,nodes,Bukit Bintang,<Null>,442641.2663,9132682.317,10,False,427
+326,328,Point,3353047443,nodes,Tourist Information,<Null>,429802.0317,9138915.338,1,False,74
+327,329,Point,<Null>,<Null>,Air  Terjun Curug Silawe,<Null>,397388.2475,9175475.864,4,False,133
+328,330,Point,<Null>,<Null>,Air Terjun Kedung Kayang,<Null>,432754.9478,9170904.68,9,False,303
+329,331,Point,<Null>,<Null>,Ketep Pass,<Null>,431766.714,9171540.583,7,False,259
+330,332,Point,<Null>,<Null>,Air Terjun Sekar langit,<Null>,429076.2716,9185656.287,7,False,259
+331,333,Point,<Null>,<Null>,Telaga Bleder,<Null>,427867.0229,9183791.052,7,False,259
+332,334,Point,<Null>,<Null>,Pemandian Air Hangat Candi Umbul,<Null>,422415.6015,9186437.987,7,False,259
+333,335,Point,<Null>,<Null>,Air Terjun Sumuran Seloprojo,<Null>,431619.0741,9186250.042,7,False,259
+334,336,Point,<Null>,<Null>,Punthuk Mongkrong,<Null>,408960.022,9156021.264,2,False,124
+335,337,Point,<Null>,<Null>,Bekas Danau Purba,<Null>,409216.9879,9160538.206,2,False,124
+336,338,Point,<Null>,<Null>,Agrowisata Desa Borobudur,<Null>,412703.952,9158376.969,2,False,124
+337,339,Point,<Null>,<Null>,Agrowisata Sentra Nanas Kembanglimus,<Null>,409762.9129,9160351.352,2,False,124
+338,340,Point,<Null>,<Null>,Agrowisata Honey Bee Garden (Desa Giri Tengah),<Null>,410295.5656,9156303.565,2,False,124
+339,341,Point,<Null>,<Null>,Susur Sungai Elo,<Null>,416321.131,9165975.037,2,False,124
+340,342,Point,<Null>,<Null>,Punthuk Mangir Gunung Payung,<Null>,406663.2946,9170960.915,4,False,133
+341,344,Point,<Null>,<Null>,Saujana Perkampungan Lereng Gunung,<Null>,412926.416,9157229.816,2,False,124
+342,345,Point,<Null>,<Null>,Bukit Menoreh,<Null>,400634.7264,9140737.671,6,False,243
+343,346,Point,<Null>,<Null>,Candi Ngawen,<Null>,418618.9401,9159392.76,2,False,124
+344,349,Point,<Null>,<Null>,Situs Brongsongan,<Null>,410911.2498,9159813.042,2,False,124
+345,351,Point,<Null>,<Null>,Situs Dipan,<Null>,412637.6614,9157482.559,2,False,124
+346,352,Point,<Null>,<Null>,Candi Asu Sengi,<Null>,428474.2043,9167897.334,9,False,303
+347,354,Point,<Null>,<Null>,Bukit Gunung Gono,<Null>,428474.2043,9167897.334,9,False,303
+348,355,Point,<Null>,<Null>,Candi Lumbung,<Null>,428395.202,9167790.132,9,False,303
+349,357,Point,<Null>,<Null>,Candi Gunungsari,<Null>,420936.8835,9159616.034,2,False,124
+350,358,Point,<Null>,<Null>,Candi Losari,<Null>,424662.1811,9155481.323,2,False,124
+351,359,Point,<Null>,<Null>,Candi Selogriyo,<Null>,408147.1801,9179222.213,4,False,133
+352,360,Point,<Null>,<Null>,Candi Batur,<Null>,408006.2969,9180966.104,4,False,133
+353,361,Point,<Null>,<Null>,Situs Plandi,<Null>,413963.2436,9163811.63,2,False,124
+354,362,Point,<Null>,<Null>,Situs Samberan,<Null>,410122.9906,9162464.17,2,False,124
+355,363,Point,<Null>,<Null>,Situs Bowongan,<Null>,410122.9906,9162464.17,2,False,124
+356,364,Point,<Null>,<Null>,Festival Telaga Bleder,<Null>,427859.8357,9183807.747,7,False,259
+357,370,Point,<Null>,<Null>,Festival Kali Elo,<Null>,416042.0152,9165758.574,2,False,124
+358,373,Point,<Null>,<Null>,Borobudur Art Center dan Village Healthy Life di Rumah Dharma Wanurejo,<Null>,413338.8935,9159536.308,2,False,124
+359,375,Point,<Null>,<Null>,Kampung Dolanan Bumiharjo,<Null>,405165.8781,9162993.42,2,False,124
+360,376,Point,<Null>,<Null>,Galeri dan Kerjainan Bambu Kebonsari,<Null>,399953.3821,9160372.896,2,False,124
+361,380,Point,<Null>,<Null>,Arena Rekreatif dan Swafoto Svargabumi Ngadiharjo,<Null>,412364.2442,9158361.409,2,False,124
+362,381,Point,<Null>,<Null>,Desa Wisata Candirejo,<Null>,414935.416,9157111.809,2,False,124
+363,382,Point,<Null>,<Null>,Desa Wisata Wanurejo,<Null>,413733.5319,9158539.949,2,False,124
+364,383,Point,<Null>,<Null>,Desa Wisata Karangrejo,<Null>,409736.1535,9158592.533,2,False,124
+365,384,Point,<Null>,<Null>,Desa Wisata Borobudur,<Null>,412696.8561,9159349.465,2,False,124
+366,388,Point,<Null>,<Null>,Desa Wisata Giritengah,<Null>,405955.1002,9156637.318,2,False,124
+367,389,Point,<Null>,<Null>,Desa Wisata Sambeng,<Null>,405955.1002,9156637.318,2,False,124
+368,390,Point,<Null>,<Null>,Desa Wisata Ngadiharjo,<Null>,408529.5827,9158060.382,2,False,124
+369,391,Point,<Null>,<Null>,Desa Wisata Majaksingi,<Null>,408529.5827,9158060.382,2,False,124
+370,392,Point,<Null>,<Null>,Desa Wisata Bigaran,<Null>,416428.5082,9154567.971,2,False,124
+371,394,Point,<Null>,<Null>,Desa Wisata Ngargogondo,<Null>,416428.5082,9154567.971,2,False,124
+372,396,Point,<Null>,<Null>,Desa Wisata Tuksongo,<Null>,412338.2487,9157674.793,2,False,124
+373,397,Point,<Null>,<Null>,Desa Wisata Ngadiharjo,<Null>,408046.8519,9158058.602,2,False,124
+374,398,Point,<Null>,<Null>,Desa Wisata Kenalan,<Null>,413054.8067,9154868.762,2,False,124
+375,399,Point,<Null>,<Null>,Desa Wisata Tegalarum,<Null>,413054.8067,9154868.762,2,False,124
+376,400,Point,<Null>,<Null>,Desa Wisata Kembanglimus,<Null>,402078.999,9160155.076,2,False,124
+377,402,Point,<Null>,<Null>,Penyangga Obyek Wisata Gembira Loka,<Null>,433442.1904,9137104.288,1,False,74
+378,403,Point,<Null>,<Null>,Gethekan Susur Sungai dan Gajah Wong Riverwalk,<Null>,431280.8197,9134319.571,1,False,74
+379,404,Point,<Null>,<Null>,Puncak Suroloyo,<Null>,409682.9783,9154717.193,2,False,124
+380,405,Point,<Null>,<Null>,Perkebunan The Nglinggo,<Null>,403619.1915,9154744.601,2,False,124
+381,406,Point,<Null>,<Null>,Goa Kiskendo,<Null>,403619.1915,9154744.601,2,False,124
+382,407,Point,<Null>,<Null>,Kalibiru,<Null>,403673.9828,9136897.736,6,False,243
+383,409,Point,<Null>,<Null>,Kawasan Malioboro-Margamulya,<Null>,430065.4391,9138450.521,1,False,74
+384,410,Point,<Null>,<Null>,Kraton Yogyakarta,<Null>,430065.4391,9138450.521,1,False,74
+385,412,Point,<Null>,<Null>,Penyangga Obyek Wisata Tamansari dan Kraton Yogyakarta,<Null>,429327.544,9136655.468,1,False,74
+386,413,Point,<Null>,<Null>,Ndalem Mangkubumen,<Null>,429237.8422,9137095.461,1,False,74
+387,417,Point,<Null>,<Null>,Ndalem Kaneman,<Null>,429237.8422,9137095.461,1,False,74
+388,418,Point,<Null>,<Null>,Ndalem Pakuningratan,<Null>,429115.8321,9136848.854,1,False,74
+389,419,Point,<Null>,<Null>,Ndalem Joyokusuman,<Null>,429558.3205,9136845.59,1,False,74
+390,421,Point,<Null>,<Null>,Istana Gedung Agung,<Null>,429864.6571,9137738.672,1,False,74
+391,422,Point,<Null>,<Null>,Masjid Gede Kauman,<Null>,429864.6571,9137738.672,1,False,74
+392,423,Point,<Null>,<Null>,Seni Budaya Lokal Ratmakan,<Null>,429699.5719,9137326.231,1,False,74
+393,424,Point,<Null>,<Null>,Makam Raja Mataram,<Null>,426739.5568,9133719.14,1,False,74
+394,425,Point,<Null>,<Null>,Kraton Kotagede,<Null>,433604.7589,9134478.334,1,False,74
+395,426,Point,<Null>,<Null>,Ndalem Kedaton Purbayan,<Null>,432773.7336,9134775.032,1,False,74
+396,427,Point,<Null>,<Null>,Cokroyudan Kotagede,<Null>,433694.5149,9134362.024,1,False,74
+397,428,Point,<Null>,<Null>,Mbumen Kotagede,<Null>,433531.2609,9134681.808,1,False,74
+398,429,Point,<Null>,<Null>,Kemasan Mboharen Kotagede,<Null>,433774.3669,9134525.652,1,False,74
+399,431,Point,<Null>,<Null>,Berbagai Seni Pertunjukan dan Hasil Budaya Tradisional Kotagede,<Null>,433438.1915,9134839.97,1,False,74
+400,432,Point,<Null>,<Null>,Bangunan Cagar Budaya Ndalem Djoyodipuran,<Null>,430371.6143,9136539.853,1,False,74
+401,436,Point,<Null>,<Null>,Penyangga Kawasan Obyek Wisata Kraton Kadipaten Pakualaman,<Null>,430141.5464,9137095.158,1,False,74
+402,438,Point,<Null>,<Null>,Museum Puro Pakualaman,<Null>,430935.0811,9137651.252,1,False,74
+403,447,Point,<Null>,<Null>,Kuliner Lapangan Karangan,<Null>,433404.138,9135237.196,1,False,74
+404,448,Point,<Null>,<Null>,Festival Kipo,<Null>,433430.5578,9134743.1,1,False,74
+405,449,Point,<Null>,<Null>,Pusat Kerajinan dan Kuliner XT Square,<Null>,432380.9052,9135858.848,1,False,74
+406,451,Point,<Null>,<Null>,Makam Ki Hajar Dewantara,<Null>,431916.7211,9137020.069,1,False,74
+407,454,Point,<Null>,<Null>,Museum Sasana Wiratama Pangeran Diponegoro,<Null>,431916.7211,9137020.069,1,False,74
+408,455,Point,<Null>,<Null>,Wisata Kuliner Seperti Jamu Ginggang dan Gudeg Permata,<Null>,431063.3515,9137669.142,1,False,74
+409,457,Point,<Null>,<Null>,Museum Biologi Universitas Gadjah Mada,<Null>,431024.4557,9137555.244,1,False,74
+410,460,Point,<Null>,<Null>,Museum Benteng Vrederburg,<Null>,430575.6489,9137806.492,1,False,74
+411,462,Point,<Null>,<Null>,Museum Pusat Angkatan Darat Dharma Wiratama,<Null>,431152.4144,9139649.307,1,False,74
+412,463,Point,<Null>,<Null>,Sentra Pembuatan Bakpia Pathuk,<Null>,429220.346,9138131.026,1,False,74
+413,464,Point,<Null>,<Null>,Goa Maria Sendangsono,<Null>,414584.6351,9152329.522,2,False,124
+414,465,Point,<Null>,<Null>,Agrowisata Bukit Bugisan,<Null>,445467.0006,9144397.137,10,False,427
+415,466,Point,<Null>,<Null>,Susur Sungai Opak,<Null>,431497.1029,9127998.487,8,False,286
+416,467,Point,<Null>,<Null>,Candi Banyunibo,<Null>,431497.1029,9127998.487,8,False,286
+417,468,Point,<Null>,<Null>,Candi Barong,<Null>,444213.4524,9140214.277,10,False,427
+418,469,Point,<Null>,<Null>,Situs Ratu Boko,<Null>,443341.3438,9141031.686,10,False,427
+419,470,Point,<Null>,<Null>,Candi Dawangsari,<Null>,444597.0412,9140643.984,10,False,427
+420,471,Point,<Null>,<Null>,Candi Gupolo,<Null>,444673.2293,9139345.201,10,False,427
+421,472,Point,<Null>,<Null>,Candi Gana,<Null>,444439.8225,9143973.138,10,False,427
+422,473,Point,<Null>,<Null>,Candi Sojiwan,<Null>,444183.7384,9142105.334,10,False,427
+423,474,Point,<Null>,<Null>,Candi Kalasan,<Null>,441818.6108,9141396.614,10,False,427
+424,475,Point,<Null>,<Null>,Candi Kedulan,<Null>,441524.2558,9144125.685,10,False,427
+425,476,Point,<Null>,<Null>,Candi Sari,<Null>,442025.1475,9142029.312,10,False,427
+426,477,Point,<Null>,<Null>,Taman Wisata Candi Prambanan,<Null>,443926.0647,9143082.926,10,True,427
+427,479,Point,<Null>,<Null>,Gondang Winangoen/Baru Sugar Mill,<Null>,451614.2043,9146498.414,10,False,427
+428,480,Point,<Null>,<Null>,Gang soka Kotagede,<Null>,433451.7555,9134499.751,1,False,74
+429,481,Point,<Null>,<Null>,Between Two Gates,<Null>,433750.5578,9134344.691,1,False,74
+430,482,Point,<Null>,<Null>,Gilang Stone & Gatheng Stone,<Null>,433759.4666,9134213.119,1,False,74
+431,483,Point,<Null>,<Null>,Situs Samberan,<Null>,408014.3749,9162462.669,2,False,124
+432,484,Point,<Null>,<Null>,Pantai Siung,<Null>,465107.0732,9095579.436,11,False,447
+433,485,Point,<Null>,<Null>,Bukit Pengilon,<Null>,466026.5447,9095133.055,11,False,447
+434,486,Point,<Null>,<Null>,Pantai Nglambor,<Null>,464605.9159,9095593.888,11,False,447
+435,487,Point,<Null>,<Null>,Pantai Jogan,<Null>,464352.3319,9095774.44,11,False,447
+436,488,Point,<Null>,<Null>,Pantai Timang,<Null>,462822.1215,9096212.456,11,False,447
+437,489,Point,<Null>,<Null>,Pantai Ngetun,<Null>,461730.8996,9096828.856,11,False,447
+438,490,Point,<Null>,<Null>,Pantai Seruni,<Null>,459424.7216,9097993.083,11,False,447
+439,491,Point,<Null>,<Null>,Pantai Watunene,<Null>,458862.0189,9098085.712,11,False,447
+440,492,Point,<Null>,<Null>,Pantai Pok Tunggal,<Null>,458341.7257,9098510.729,11,False,447
+441,493,Point,<Null>,<Null>,Pantai Watulawang,<Null>,457908.6126,9098694.128,11,False,447
+442,494,Point,<Null>,<Null>,Pantai Trenggole,<Null>,457580.4156,9098886.714,11,False,447
+443,495,Point,<Null>,<Null>,Pantai Indrayanti,<Null>,457358.3973,9099044.624,11,False,447
+444,496,Point,<Null>,<Null>,Pantai Ngandong,<Null>,456619.5016,9099512.435,11,False,447
+445,497,Point,<Null>,<Null>,Pantai Slili,<Null>,456242.9618,9099625.888,11,False,447
+446,498,Point,<Null>,<Null>,Waterpark Pantai Sadranan,<Null>,456420.6239,9099571.023,11,True,447
+447,499,Point,<Null>,<Null>,Pantai Krakal,<Null>,455784.4794,9099644.66,11,False,447
+448,500,Point,<Null>,<Null>,Pantai Drini,<Null>,453458.5885,9100397.253,11,False,447
+449,501,Point,<Null>,<Null>,On The Rock - Drini,<Null>,453655.7063,9100608.461,11,False,447
+450,502,Point,<Null>,<Null>,Pantai Watu Kodok,<Null>,453167.0224,9100526.663,11,False,447
+451,503,Point,<Null>,<Null>,Pantai Sepanjang,<Null>,451822.1311,9100661.591,11,False,447
+452,504,Point,<Null>,<Null>,Pantai Mbuluk,<Null>,450661.5662,9100924.553,11,False,447
+453,505,Point,<Null>,<Null>,Mercusuar Tanjung Baron,<Null>,449944.1869,9101344.212,11,False,447
+454,506,Point,<Null>,<Null>,Pantai Baron,<Null>,450282.283,9101420.793,11,False,447
+455,507,Point,<Null>,<Null>,Pantai Ngrenean,<Null>,446476.598,9102163.153,11,False,447
+456,508,Point,<Null>,<Null>,Pantai Ngobaran,<Null>,445284.1379,9102549.947,11,False,447
+457,509,Point,<Null>,<Null>,Pantai Gesing,<Null>,441383.102,9103654.194,11,False,447
+458,510,Point,<Null>,<Null>,HeHa Ocean View,<Null>,440676.2763,9103936.956,11,False,447
+459,511,Point,<Null>,<Null>,Pantai Kesirat,<Null>,437631.2581,9105205.591,5,False,235
+460,512,Point,<Null>,<Null>,Pantai Ngunggah,<Null>,434852.2491,9106914.496,5,False,235
+461,513,Point,<Null>,<Null>,Laut Bekah,<Null>,431166.6694,9107791.134,5,False,235
+462,514,Point,<Null>,<Null>,Obelix Sea View,<Null>,428029.8624,9112829.154,5,False,235
+463,515,Point,<Null>,<Null>,Pantai Cemara Sewu,<Null>,424612.2279,9113361.319,5,False,235
+464,516,Point,<Null>,<Null>,Pantai Depok,<Null>,422261.2528,9114069.114,5,False,235
+465,517,Point,<Null>,<Null>,Pantai Goa Cemara,<Null>,417364.3534,9115981.775,5,False,235
+466,518,Point,<Null>,<Null>,Pantai Cangkring,<Null>,416155.4252,9116199.324,5,False,235
+467,519,Point,<Null>,<Null>,Pantai Kuwaru,<Null>,414746.1289,9116693.03,5,False,235
+468,520,Point,<Null>,<Null>,Pantai Sadeng,<Null>,477380.1664,9094306.992,11,False,447
+469,521,Point,<Null>,<Null>,Bengawan Solo Purba,<Null>,478633.3582,9096564.506,11,False,447
+470,522,Point,<Null>,<Null>,Pantai Glagah Indah,<Null>,398322.4301,9125014.149,6,False,243
+471,523,Point,<Null>,<Null>,Pantai Karangwuni,<Null>,399934.712,9124343.315,6,False,243
+472,524,Point,<Null>,<Null>,Pantai Mlarangan Asri,<Null>,405559.5975,9121646.441,6,False,243
+473,525,Point,<Null>,<Null>,Pantai Bidara,<Null>,406417.9729,9121167.897,6,False,243
+474,526,Point,<Null>,<Null>,Pantai Bugel,<Null>,406597.9225,9121075.404,6,False,243
+475,527,Point,<Null>,<Null>,Pantai Trisik,<Null>,409938.428,9119252.942,5,False,235
+476,528,Point,<Null>,<Null>,Pantai Baros,<Null>,421038.2936,9114732.984,5,False,235
+477,529,Point,<Null>,<Null>,Pantai Samas,<Null>,418980.8315,9115067.233,5,False,235
+478,530,Point,<Null>,<Null>,Gumuk Pasir Parangkusumo,<Null>,425056.7668,9113638.573,5,False,235
+479,531,Point,<Null>,<Null>,Gamplong Studio Alam,<Null>,415880.8283,9137194.335,6,False,243
+480,532,Point,<Null>,<Null>,Pantai Srakung,<Null>,474481.3129,9093955.825,11,False,447
+481,533,Point,<Null>,<Null>,Pantai Sinden,<Null>,469305.8465,9093970.161,11,False,447
+482,534,Point,<Null>,<Null>,Pantai Jungwok,<Null>,468396.9593,9093887.432,11,False,447
+483,535,Point,<Null>,<Null>,Kedung Pengilon,<Null>,421611.6503,9131563.77,1,False,74
+484,536,Point,<Null>,<Null>,Curug Pulosari,<Null>,421410.9457,9131005.407,1,False,74
+485,537,Point,<Null>,<Null>,Curug Banyunibo,<Null>,421377.3131,9130274.339,1,False,74
